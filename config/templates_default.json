@@ -1,0 +1,293 @@
+{
+  "_comment": "内置播报模板（与代码默认值等价）。改这里即可调整默认说法；weight 是组内被抽中的权重。",
+  "enter_zone_low": {
+    "group": "enter_zone",
+    "variants": [
+      "现在我们已经进入了{zone}题区",
+      "接下来进入{zone}题区",
+      "好的，现在已经来到了{zone}题区"
+    ],
+    "slots": [
+      "zone"
+    ],
+    "weight": 0.9
+  },
+  "enter_zone_high": {
+    "group": "enter_zone",
+    "variants": [
+      "现在大家都已经做出至少{zone}道题了",
+      "以上队伍已经至少做出了{zone}题"
+    ],
+    "slots": [
+      "zone"
+    ],
+    "weight": 0.1
+  },
+  "no_new_sub_status": {
+    "group": "status_no_sub",
+    "variants": [
+      "{team}没有新的提交了",
+      "{team}，没有新的提交",
+      "{team}"
+    ],
+    "slots": [
+      "team"
+    ]
+  },
+  "submission_pending": {
+    "group": "submission",
+    "variants": [
+      "{team}有一个{attempt}发的提交，他们能否通过呢？",
+      "{team}，{attempt}发的提交"
+    ],
+    "slots": [
+      "team",
+      "attempt"
+    ],
+    "weight": 0.1
+  },
+  "submission_pending_alt": {
+    "group": "submission",
+    "variants": [
+      "{team}的{letter}题提交，能否通过呢？",
+      "{team}，他们的{letter}题",
+      "{team}，{letter}题的提交",
+      "接下来是{team}，他们的{letter}题"
+    ],
+    "slots": [
+      "team",
+      "letter"
+    ],
+    "weight": 0.3
+  },
+  "submission_pending_alt2": {
+    "group": "submission",
+    "variants": [
+      "{team}的{letter}题有一个{attempt}发提交，他们能否通过呢？",
+      "{team}有一个{attempt}发{letter}题提交，能否通过呢？",
+      "{team}{attempt}发{letter}题的提交",
+      "{team}{letter}题有{attempt}发提交",
+      "{team}有{attempt}发{letter}题的提交",
+      "接下来是{team}，{attempt}发{letter}题的提交"
+    ],
+    "slots": [
+      "team",
+      "letter",
+      "attempt"
+    ],
+    "weight": 0.6
+  },
+  "submission_pending_noname": {
+    "group": "submission_noname",
+    "variants": [
+      "{letter}题还有一个{attempt}发的提交，能否通过呢？",
+      "还有{attempt}发{letter}题的提交，能否通过呢？",
+      "还有{attempt}发{letter}题的提交",
+      "{attempt}发{letter}题的提交"
+    ],
+    "slots": [
+      "letter",
+      "attempt"
+    ],
+    "weight": 0.3
+  },
+  "submission_pending_noname_alt": {
+    "group": "submission_noname",
+    "variants": [
+      "接下来是{letter}题，他们能否通过呢？",
+      "{letter}题的提交……",
+      "接着看{letter}题。",
+      "{letter}题",
+      "还有{letter}题"
+    ],
+    "slots": [
+      "letter"
+    ],
+    "weight": 0.7
+  },
+  "accepted_long": {
+    "group": "accepted",
+    "variants": [
+      "恭喜他们通过{letter}题",
+      "{letter}题通过了，恭喜他们"
+    ],
+    "slots": [
+      "letter"
+    ],
+    "weight": 0.1
+  },
+  "accepted_mid": {
+    "group": "accepted",
+    "variants": [
+      "恭喜通过了",
+      "恭喜通过了{letter}题"
+    ],
+    "slots": [
+      "letter"
+    ],
+    "weight": 0.3
+  },
+  "accepted_short": {
+    "group": "accepted",
+    "variants": [
+      "通过",
+      "通过了"
+    ],
+    "weight": 0.6
+  },
+  "rejected": {
+    "group": "rejected",
+    "variants": [
+      "很遗憾，没有通过。"
+    ],
+    "weight": 0.3
+  },
+  "rejected_short": {
+    "group": "rejected",
+    "variants": [
+      "没有通过。"
+    ],
+    "weight": 0.7
+  },
+  "no_new_sub_high": {
+    "group": "no_new_sub",
+    "variants": [
+      "{rank}名",
+      "第{rank}名",
+      "位列第{rank}名",
+      "获得第{rank}名"
+    ],
+    "slots": [
+      "rank"
+    ]
+  },
+  "zone_end": {
+    "group": "zone_end",
+    "variants": [
+      "止步于{zone}题区"
+    ],
+    "slots": [
+      "zone"
+    ]
+  },
+  "award": {
+    "group": "award",
+    "variants": [
+      "恭喜获得{award}",
+      "获得{award}"
+    ],
+    "slots": [
+      "award"
+    ]
+  },
+  "no_submissions_at_all": {
+    "group": "no_submissions_at_all",
+    "variants": [
+      "{team}没有任何提交"
+    ]
+  },
+  "late_submission": {
+    "group": "late_submission",
+    "variants": [
+      "{team}在{letter}题有{time}分钟的提交，能否通过呢？",
+      "{team}有一个{time}分钟的{letter}题提交，能通过吗？",
+      "{team}，{time}分钟的{letter}题提交……"
+    ],
+    "slots": [
+      "team",
+      "letter",
+      "time"
+    ]
+  },
+  "many_submissions": {
+    "group": "many_submissions",
+    "variants": [
+      "{team}在{letter}题有{attempt}发提交，能通过吗？",
+      "{team}在{letter}题共交了{attempt}发，能通过吗？",
+      "{team}的{letter}题有{attempt}发提交，能否通过呢？"
+    ],
+    "slots": [
+      "team",
+      "letter",
+      "attempt"
+    ]
+  },
+  "zone_here": {
+    "group": "zone_here",
+    "variants": [
+      "位于{zone}题区"
+    ],
+    "slots": [
+      "zone"
+    ]
+  },
+  "bulk_intro": {
+    "group": "bulk_intro",
+    "variants": [
+      "{team}交了很多发提交",
+      "{team}在封榜之后交了很多发"
+    ],
+    "slots": [
+      "team"
+    ]
+  },
+  "bulk_reject": {
+    "group": "bulk_reject",
+    "variants": [
+      "{letter}题没有通过",
+      "{letter}题，没过"
+    ],
+    "slots": [
+      "letter"
+    ]
+  },
+  "enter_zone_first": {
+    "group": "enter_zone_first",
+    "variants": [
+      "大家现在都有通过的题目了"
+    ]
+  },
+  "first_to_solve_suffix": {
+    "group": "fts_suffix",
+    "variants": [
+      "同时也是{fts}的一血",
+      "他们也是{fts}的首个通过"
+    ],
+    "slots": [
+      "fts"
+    ]
+  },
+  "outcome_rank_named": {
+    "group": "outcome_rank",
+    "variants": [
+      "{team}，{rank}名",
+      "{team}，获得{rank}名",
+      "{team}，位列{rank}名"
+    ],
+    "slots": [
+      "team",
+      "rank"
+    ]
+  },
+  "outcome_zone_named": {
+    "group": "outcome_zone",
+    "variants": [
+      "{team}，位于{zone}题区",
+      "{team}，{zone}题区"
+    ],
+    "slots": [
+      "team",
+      "zone"
+    ]
+  },
+  "outcome_rank_top": {
+    "group": "outcome_rank_top",
+    "variants": [
+      "获得第{rank}名",
+      "恭喜他们获得第{rank}名"
+    ],
+    "slots": [
+      "rank"
+    ]
+  }
+}

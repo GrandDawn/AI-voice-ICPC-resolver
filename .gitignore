@@ -1,0 +1,36 @@
+# 生成物 / 现场物料
+build/
+logs/
+*.log
+
+# 模型权重（体积大，按仓库说明自行下载）
+model/
+
+# 上游源码与官方发行包（本地解压，不提交）
+vendor/
+
+# 比赛数据：含真实队伍与选手信息，绝不入库
+/*.xml
+!examples/sample_contest.xml
+文本_required.txt
+*.ogg
+reference.ogg
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 音频（太大，单独用 U 盘/Release 分发）
+*.wav
+!examples/voice/*.wav
+
+# 本地真实读音表（含真实队名，不入库）
+config/team_pronounce.real.json
+
+# 本地临时文件
+tmp.txt
+.dsh-mail-assistant/
+.DS_Store
+Thumbs.db

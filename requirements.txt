@@ -1,0 +1,9 @@
+# 真实语音合成才需要；fake 后端与全部单元测试只用标准库
+qwen-tts>=0.1
+soundfile>=0.12
+
+# 可选：vLLM-Omni 离线批量推理（GPU 吞吐更高）
+# vllm-omni
+
+# 可选：FlashAttention 2（官方推荐，降低显存占用）
+# flash-attn

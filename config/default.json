@@ -1,0 +1,56 @@
+{
+  "script": {
+    "seed": 20261129,
+    "awardProbability": 0.5,
+    "awardEdgeCount": 2,
+    "postRevealGapMs": 1000,
+    "speakZoneEnd": true,
+    "speakNoNewSub": true
+  },
+  "synth": {
+    "variantsPerText": 2
+  },
+  "tts": {
+    "backend": "qwen3-tts",
+    "model": "model/Qwen3-TTS-12Hz-1.7B-Base",
+    "device": "cpu",
+    "dtype": "auto",
+    "refAudio": "reference.ogg",
+    "refText": "「技术料理」厨师、「甜点大校」爱可菲，向你致以问候。贵为神明座上宾的你，也应享用提瓦特最顶尖的美食，希望我的作品能让你满意。如果对烹饪技艺有兴趣，我愿意与你分享所有心得，带你前往厨艺奥秘的殿堂…不过，成为我的学员前，还请做好充分的心理准备，我可不接受半路退学哦？",
+    "xVectorOnly": false,
+    "speaker": null,
+    "language": "Chinese",
+    "instruct": null,
+    "sampleRate": 24000
+  },
+  "teamPronounce": "config/team_pronounce.json",
+  "lateSubmissionMinutes": 290,
+  "manySubmissionAttempts": 10,
+  "jAsGouProbability": 0.5,
+  "lateBeforeEndMinutes": 5,
+  "bulkProblemCount": 4,
+  "lateMaxAttempts": 3,
+  "variantBoostPer": 10,
+  "variantBoostExtra": 2,
+  "variantBoost": {
+    "没有通过": 5,
+    "很遗憾，没有通过": 4,
+    "通过": 4,
+    "通过了": 4
+  },
+  "speakFirstToSolveSuffix": true,
+  "liangSlots": [
+    "zone",
+    "attempt",
+    "number",
+    "time"
+  ],
+  "deferClimbersOutcome": false,
+  "topRankForced": 10,
+  "deferOutcomeAfterAccept": false,
+  "skipZoneAtMostTeams": 1,
+  "longTeamNameThreshold": 10,
+  "teamNameShort": {
+    "示例长队名（超过十个字符的队名）": "示例短名"
+  }
+}
